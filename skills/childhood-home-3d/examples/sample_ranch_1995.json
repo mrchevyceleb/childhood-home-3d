@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "slug": "oakwood_1995",
+    "plaque_text": "OAKWOOD FAMILY 1995",
+    "era": "1995",
+    "print_scale": 85,
+    "printer_bed_mm": [320, 320]
+  },
+  "site": {
+    "plinth_bounds_ft": [-35.0, 29.0, -30.0, 42.0],
+    "corner_radius_mm": 6.0,
+    "base_thickness_mm": 12.0,
+    "slope": {
+      "front_grade_ft": 0.0,
+      "rear_grade_ft": -5.4,
+      "far_back_grade_ft": -8.2,
+      "road_swale_dip_ft": -0.6
+    },
+    "driveway": {
+      "style": "gravel",
+      "width_ft": 10.5,
+      "points_ft": [
+        [29.0, 31.5],
+        [15.0, 31.0],
+        [2.0, 31.2],
+        [-10.0, 32.0]
+      ]
+    },
+    "trees": []
+  },
+  "house": {
+    "width_x_ft": 26.0,
+    "length_y_ft": 48.0,
+    "main_floor_z_ft": 3.0,
+    "wall_height_ft": 8.2,
+    "roof_pitch": 0.20,
+    "overhang_eave_ft": 1.1,
+    "overhang_rake_ft": 1.6,
+    "chimney": {
+      "x_ft": 0.0,
+      "y_ft": -12.0,
+      "height_above_ridge_ft": 2.3
+    },
+    "basement": {
+      "floor_z_ft": -5.5,
+      "door": { "wall": "-x", "along_ft": 15.5, "width_ft": 3.0, "height_ft": 6.5 },
+      "hoppers": [
+        { "wall": "-x", "along_ft": -16.0, "width_ft": 3.0, "height_ft": 1.6 },
+        { "wall": "-x", "along_ft": -8.0, "width_ft": 3.0, "height_ft": 1.6 }
+      ]
+    },
+    "openings": [
+      { "wall": "+x", "along_ft": -18.0, "width_ft": 3.0, "height_ft": 4.0, "sill_ft": 2.4, "kind": "window", "shutters": true },
+      { "wall": "+x", "along_ft": -9.0,  "width_ft": 4.0, "height_ft": 4.0, "sill_ft": 2.4, "kind": "window", "shutters": true },
+      { "wall": "+x", "along_ft": -1.5,  "width_ft": 3.2, "height_ft": 6.7, "sill_ft": 0.0, "kind": "door",   "shutters": false },
+      { "wall": "+x", "along_ft": 12.0,  "width_ft": 3.0, "height_ft": 3.8, "sill_ft": 2.6, "kind": "window", "shutters": true },
+      { "wall": "+x", "along_ft": 19.0,  "width_ft": 3.0, "height_ft": 4.0, "sill_ft": 2.4, "kind": "window", "shutters": true },
+      { "wall": "-x", "along_ft": -17.5, "width_ft": 2.8, "height_ft": 3.2, "sill_ft": 3.3, "kind": "window", "shutters": true },
+      { "wall": "-x", "along_ft": -7.5,  "width_ft": 3.2, "height_ft": 3.4, "sill_ft": 3.0, "kind": "window", "shutters": true },
+      { "wall": "-x", "along_ft": 3.0,   "width_ft": 6.0, "height_ft": 6.7, "sill_ft": 0.0, "kind": "sliding_door", "shutters": false },
+      { "wall": "-x", "along_ft": 11.5,  "width_ft": 3.0, "height_ft": 4.0, "sill_ft": 2.4, "kind": "window", "shutters": false },
+      { "wall": "+y", "along_ft": -5.5,  "width_ft": 3.0, "height_ft": 4.0, "sill_ft": 2.4, "kind": "window", "shutters": true },
+      { "wall": "+y", "along_ft": 6.5,   "width_ft": 3.0, "height_ft": 4.0, "sill_ft": 2.4, "kind": "window", "shutters": true },
+      { "wall": "-y", "along_ft": -3.5,  "width_ft": 2.2, "height_ft": 3.0, "sill_ft": 3.3, "kind": "window", "shutters": false },
+      { "wall": "-y", "along_ft": 9.2,   "width_ft": 3.0, "height_ft": 4.0, "sill_ft": 2.4, "kind": "window", "shutters": true }
+    ]
+  },
+  "front_entry": {
+    "style": "basic_steps",
+    "y_center_ft": -1.5,
+    "width_y_ft": 4.4,
+    "landing_x_ft": 3.0,
+    "stair_run_x_ft": 4.2,
+    "n_steps": 4
+  },
+  "back_deck": {
+    "present": true,
+    "depth_x_ft": 10.0,
+    "y_min_ft": -3.0,
+    "y_max_ft": 9.0,
+    "stair_style": "open_boards",
+    "stair_side": "-y",
+    "stair_x_min_ft": -21.2,
+    "stair_x_max_ft": -17.6,
+    "stair_run_ft": 10.0,
+    "n_steps": 11
+  },
+  "interior": {
+    "rooms": [
+      { "name": "Laundry", "label_xy_ft": [-10.0, -21.5] },
+      { "name": "Primary Bath", "label_xy_ft": [-4.0, -21.5] },
+      { "name": "Primary Bed", "label_xy_ft": [5.5, -21.5] },
+      { "name": "Galley Kitchen", "label_xy_ft": [-7.5, -9.0] },
+      { "name": "Family Room", "label_xy_ft": [4.5, -8.5] },
+      { "name": "Dining", "label_xy_ft": [-6.2, 3.0] },
+      { "name": "Living Room", "label_xy_ft": [-6.0, 16.5] },
+      { "name": "Bedroom 2", "label_xy_ft": [6.5, 5.0] },
+      { "name": "Bath", "label_xy_ft": [9.0, 12.8] },
+      { "name": "Bedroom 3", "label_xy_ft": [6.5, 19.8] }
+    ],
+    "partitions": [
+      { "p1": [-12.5, -13.8], "p2": [-6.6, -13.8], "door_t": 0.48, "door_w": 2.8 },
+      { "p1": [-6.6, -13.8],  "p2": [12.5, -13.8], "door_t": 0.41, "door_w": 2.9 },
+      { "p1": [-6.6, -23.5],  "p2": [-6.6, -13.8] },
+      { "p1": [-0.8, -23.5],  "p2": [-0.8, -13.8], "door_t": 0.62, "door_w": 2.6 },
+      { "p1": [-2.0, -10.5],  "p2": [-2.0, -3.0] },
+      { "p1": [-12.5, 9.0],   "p2": [-3.5, 9.0] },
+      { "p1": [0.5, 0.0],     "p2": [12.5, 0.0] },
+      { "p1": [0.5, 0.0],     "p2": [0.5, 9.8] },
+      { "p1": [0.5, 9.8],     "p2": [12.5, 9.8],  "door_t": 0.19, "door_w": 2.8 },
+      { "p1": [5.0, 9.8],     "p2": [5.0, 15.6],  "door_t": 0.50, "door_w": 2.5 },
+      { "p1": [0.5, 15.6],    "p2": [12.5, 15.6], "door_t": 0.19, "door_w": 2.8 },
+      { "p1": [0.5, 15.6],    "p2": [0.5, 23.5] }
+    ],
+    "furniture": [
+      { "type": "washer", "x": -11.0, "y": -22.2, "angle": 0 },
+      { "type": "dryer",  "x": -8.2,  "y": -22.2, "angle": 0 },
+      { "type": "water_heater", "x": -11.2, "y": -16.0 },
+      { "type": "tub",    "x": -5.2,  "y": -18.5, "length": 6.6, "angle": 0, "shower": true },
+      { "type": "toilet", "x": -5.1,  "y": -22.3, "angle": 0 },
+      { "type": "vanity", "x": -2.3,  "y": -22.3, "width": 2.4, "depth": 1.9, "angle": 0 },
+      { "type": "closet", "x": 3.4,   "y": -22.0, "width": 4.2, "angle": 0 },
+      { "type": "crt_tv", "x": 0.4,   "y": -19.5, "angle": -90 },
+      { "type": "bed",    "x": 8.8,   "y": -18.8, "width": 5.1, "length": 6.8, "angle": 0, "queen": true },
+      { "type": "kitchen_sink", "x": -11.2, "y": -7.8, "width": 4.0, "angle": -90 },
+      { "type": "stove",  "x": -11.2, "y": -4.4, "angle": 0 },
+      { "type": "fridge", "x": -3.2,  "y": -7.5, "angle": 0 },
+      { "type": "cabinet","x": -3.3,  "y": -4.5, "width": 2.8, "depth": 2.1, "angle": 90 },
+      { "type": "couch",  "x": 0.0,   "y": -6.8, "width": 6.8, "depth": 3.0, "angle": -90, "seats": 3 },
+      { "type": "couch",  "x": 5.3,   "y": -3.2, "width": 4.3, "depth": 2.6, "angle": 180, "seats": 2 },
+      { "type": "desk_pc","x": 6.8,   "y": -12.5, "angle": 0 },
+      { "type": "dining_table", "x": -6.2, "y": 3.0, "width": 5.8, "depth": 3.7, "chairs": 4 },
+      { "type": "archway","x": -1.5,  "y": 9.0,  "width": 4.4, "angle": 0 },
+      { "type": "wood_stove", "x": -10.0, "y": 17.8, "angle": 0 },
+      { "type": "couch",  "x": -7.5,  "y": 10.7, "width": 7.0, "depth": 3.0, "angle": 0, "seats": 3 },
+      { "type": "couch",  "x": -1.4,  "y": 19.2, "width": 7.2, "depth": 3.0, "angle": 90, "seats": 3 },
+      { "type": "bed",    "x": 9.0,   "y": 2.1,  "width": 3.2, "length": 6.4, "angle": 0 },
+      { "type": "bed",    "x": 9.0,   "y": 7.8,  "width": 3.2, "length": 6.4, "angle": 0 },
+      { "type": "tub",    "x": 9.5,   "y": 11.4, "length": 4.8, "angle": 90 },
+      { "type": "toilet", "x": 6.4,   "y": 14.3, "angle": 180 },
+      { "type": "vanity", "x": 10.0,  "y": 14.3, "width": 3.4, "depth": 1.9, "angle": 180 },
+      { "type": "bed",    "x": 9.1,   "y": 21.6, "width": 3.3, "length": 6.2, "angle": 0 }
+    ]
+  }
+}

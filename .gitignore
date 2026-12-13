@@ -1,0 +1,28 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local working builds, personal site data, and generated 3D artifacts
+work/
+outputs/
+renders/
+*.stl
+*.3mf
+*.glb
+*.gltf
+*.npz
+*.blend
+*.blend1
+
+# Environment & local secrets (never commit!)
+.env
+.env.*
+*.pem
+*.key
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
