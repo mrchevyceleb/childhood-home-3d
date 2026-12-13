@@ -7,6 +7,7 @@
 #   "numpy>=1.26",
 #   "scipy>=1.11",
 #   "lxml>=5.0",
+#   "networkx>=3.0",
 # ]
 # ///
 """Universal JSON-driven childhood home 3D print & digital GLB compiler.
